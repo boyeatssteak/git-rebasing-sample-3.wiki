@@ -12,10 +12,10 @@ NOTES:
 
 ## Fake Project Steps
 Boxes are user commits, circles are nodes where a merge or rebase action happens. Filled circles are required to be merges by the [golden rule](https://www.atlassian.com/git/tutorials/merging-vs-rebasing#the-golden-rule-of-rebasing). Colors indicate branches, black and red being the only branches tracked at origin.
- ![Project Steps](/img/project-steps.jpg)
+ ![Project Steps](img/project-steps.jpg)
 
  ## Comparison of resulting commit histories
- ![Comparing Commit Histories](/img/comparing-commit-histories.jpg)
+ ![Comparing Commit Histories](img/comparing-commit-histories.jpg)
 
  ## Links
  Check the commit histories out for yourself:
